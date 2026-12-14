@@ -1,6 +1,6 @@
 ## vivado_10bit_CSA
-## REG NUM :
-## NAME :
+## REG NUM : 212226370001
+## NAME : Kristina R Katherin
 ## EXPERIMENT – 5  10-BIT CARRY SELECT ADDER (CSA)
 ##  TITLE
 Implementation of a 10-bit Carry Select Adder (CSA) on Spartan-7 Boolean Board using Vivado
@@ -159,6 +159,7 @@ set_property -dict { PACKAGE_PIN G2 IOSTANDARD LVCMOS33 } [get_ports {LED[1]}]
 set_property -dict { PACKAGE_PIN E6 IOSTANDARD LVCMOS33 } [get_ports {LEDC}]
 ```
 ## OUTPUT
+<img width="1090" height="613" alt="image" src="https://github.com/user-attachments/assets/89943b2d-0939-465b-b9ca-cef7d5a2bf73" />
 
 ## RESULT
 The 10-bit Carry Select Adder was successfully designed, simulated, synthesized, and implemented on the Spartan-7 Boolean board.
